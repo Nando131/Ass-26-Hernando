@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f6fa;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+.ant-table {
+  background: white !important;
+  border-radius: 10px !important;
+}
+
+.ant-btn-primary {
+  background-color: #1677ff !important;
+  border-radius: 8px !important;
+}
